@@ -1,0 +1,12 @@
+{
+  "bacterial_leaf_blight": 0,
+  "brown_spot": 1,
+  "healthy": 2,
+  "leaf_blast": 3,
+  "leaf_scald": 4,
+  "narrow_brown_spot": 5,
+  "neck_blast": 6,
+  "rice_hispa": 7,
+  "sheath_blight": 8,
+  "tungro": 9
+}

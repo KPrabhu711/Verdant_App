@@ -1,0 +1,114 @@
+{
+  "resources": [
+    {
+      "resource_id": "neem_oil",
+      "resource_type": "biocontrol",
+      "name_generic": "Neem Oil (Azadirachtin-based)",
+      "what_it_does": "Broad-spectrum botanical insecticide/fungicide",
+      "common_pack_sizes": ["100ml", "250ml", "500ml", "1L"],
+      "usage_units": "3-5ml per liter of water",
+      "price_range_inr": "Rs80-Rs250",
+      "availability_tags": ["local_agri_shop", "online", "cooperative"],
+      "notes": "Mix with water + small amount of soap emulsifier. Spray in evening. Shelf life 2 years."
+    },
+    {
+      "resource_id": "yellow_sticky_trap",
+      "resource_type": "trap",
+      "name_generic": "Yellow Sticky Trap",
+      "what_it_does": "Traps whitefly, aphids, thrips, and other flying insects",
+      "common_pack_sizes": ["10 traps", "25 traps"],
+      "usage_units": "4-6 traps per acre, hang at crop canopy height",
+      "price_range_inr": "Rs30-Rs80 per pack",
+      "availability_tags": ["local_agri_shop", "online"],
+      "notes": "Replace every 4-6 weeks or when full."
+    },
+    {
+      "resource_id": "urea_fertilizer",
+      "resource_type": "fertilizer",
+      "name_generic": "Urea (46% Nitrogen)",
+      "what_it_does": "Nitrogen source for nitrogen-deficiency correction",
+      "common_pack_sizes": ["1kg", "5kg", "50kg"],
+      "usage_units": "5-10kg per acre, soil application or 2% foliar spray",
+      "price_range_inr": "Rs270-Rs300 per 45kg bag",
+      "availability_tags": ["local_agri_shop", "cooperative", "govt_outlet"],
+      "notes": "Apply in the evening. Avoid excess application - causes lodging."
+    },
+    {
+      "resource_id": "zinc_sulphate",
+      "resource_type": "micronutrient",
+      "name_generic": "Zinc Sulphate (ZnSO4)",
+      "what_it_does": "Corrects zinc deficiency (khaira disease in rice, white bud in maize)",
+      "common_pack_sizes": ["500g", "1kg", "5kg"],
+      "usage_units": "25kg per acre soil application or 0.5% foliar spray",
+      "price_range_inr": "Rs50-Rs150 per kg",
+      "availability_tags": ["local_agri_shop", "cooperative", "govt_outlet"],
+      "notes": "Do not mix with phosphate fertilizers in same spray."
+    },
+    {
+      "resource_id": "npk_191919",
+      "resource_type": "fertilizer",
+      "name_generic": "NPK 19:19:19 (Water Soluble)",
+      "what_it_does": "Balanced nutrition for general deficiency",
+      "common_pack_sizes": ["500g", "1kg", "5kg"],
+      "usage_units": "3-5g per liter, foliar spray",
+      "price_range_inr": "Rs80-Rs200 per kg",
+      "availability_tags": ["local_agri_shop", "online"],
+      "notes": "Use with a spreader-sticker for better absorption."
+    },
+    {
+      "resource_id": "copper_fungicide",
+      "resource_type": "pesticide",
+      "name_generic": "Copper-based Fungicide (Copper Oxychloride 50% WP)",
+      "what_it_does": "Broad-spectrum contact fungicide for leaf diseases",
+      "common_pack_sizes": ["100g", "250g", "500g"],
+      "usage_units": "3g per liter of water",
+      "price_range_inr": "Rs80-Rs200 per 250g",
+      "availability_tags": ["local_agri_shop", "cooperative"],
+      "notes": "Use PPE - gloves, mask, goggles. Do not apply in rain. PHI 7 days."
+    },
+    {
+      "resource_id": "trichoderma",
+      "resource_type": "biocontrol",
+      "name_generic": "Trichoderma viride (Bio-fungicide)",
+      "what_it_does": "Biological fungal antagonist for soil and foliar fungal diseases",
+      "common_pack_sizes": ["250g", "500g", "1kg"],
+      "usage_units": "5-10g per liter water for foliar; 250g per 15kg compost for soil",
+      "price_range_inr": "Rs100-Rs300 per 500g",
+      "availability_tags": ["local_agri_shop", "online", "cooperative"],
+      "notes": "Do not mix with chemical fungicides. Store in cool dry place."
+    },
+    {
+      "resource_id": "pheromone_trap",
+      "resource_type": "trap",
+      "name_generic": "Pheromone Trap (Species-specific)",
+      "what_it_does": "Monitors and traps specific pest moths (stem borer, bollworm)",
+      "common_pack_sizes": ["5 traps + lures", "10 traps + lures"],
+      "usage_units": "4-5 traps per acre",
+      "price_range_inr": "Rs50-Rs150 per trap with lure",
+      "availability_tags": ["local_agri_shop", "online", "cooperative"],
+      "notes": "Replace lures every 4 weeks."
+    },
+    {
+      "resource_id": "dap_fertilizer",
+      "resource_type": "fertilizer",
+      "name_generic": "DAP (Di-ammonium Phosphate 18:46:0)",
+      "what_it_does": "Phosphorus and nitrogen source for phosphorus deficiency",
+      "common_pack_sizes": ["1kg", "5kg", "50kg"],
+      "usage_units": "50-100kg per acre, basal application",
+      "price_range_inr": "Rs1,350 per 50kg bag",
+      "availability_tags": ["local_agri_shop", "cooperative", "govt_outlet"],
+      "notes": "Apply before sowing or as basal dose."
+    },
+    {
+      "resource_id": "bordeaux_mixture",
+      "resource_type": "pesticide",
+      "name_generic": "Bordeaux Mixture (Copper Sulphate + Lime)",
+      "what_it_does": "Protective fungicide for blast, blight, and downy mildew",
+      "common_pack_sizes": ["DIY: CuSO4 500g + lime 500g per 50L"],
+      "usage_units": "1% Bordeaux: 1kg CuSO4 + 1kg lime in 100L water",
+      "price_range_inr": "Rs60-Rs120 per kg CuSO4",
+      "availability_tags": ["local_agri_shop", "cooperative"],
+      "notes": "Prepare fresh before use. Wear PPE. Do not use on stressed plants."
+    }
+  ]
+}
